@@ -10,7 +10,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  ci:
+  pipeline:
+    name: Pipeline
     runs-on: ubuntu-latest
     permissions:
       contents: write
