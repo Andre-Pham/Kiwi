@@ -45,6 +45,8 @@ export function ShowcasePage() {
           <ShowcaseImage
             src="/assets/everbound-showcase.jpg"
             mobileSrc="/assets/everbound-showcase-mobile.jpg"
+            size={{ width: 2300, height: 1000 }}
+            mobileSize={{ width: 838, height: 1000 }}
             alt="Everbound gameplay on an iPhone"
           />
 
@@ -66,6 +68,8 @@ export function ShowcasePage() {
           <ShowcaseImage
             src="/assets/zilliax-showcase.jpg"
             mobileSrc="/assets/zilliax-showcase-mobile.jpg"
+            size={{ width: 2000, height: 891 }}
+            mobileSize={{ width: 1546, height: 1000 }}
             alt="Zilliax UI components"
           />
 
@@ -95,6 +99,8 @@ export function ShowcasePage() {
           <ShowcaseImage
             src="/assets/swift-local-showcase.jpg"
             mobileSrc="/assets/swift-local-showcase-mobile.jpg"
+            size={{ width: 2299, height: 1000 }}
+            mobileSize={{ width: 1433, height: 1000 }}
             alt="SwiftLocal code example"
           />
 
