@@ -1,2 +1,1 @@
-cd kiwi
 npx lint-staged
