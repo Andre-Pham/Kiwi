@@ -108,7 +108,7 @@ export function MobileNav({
             data-mobile-menu
             role="region"
             aria-label="Site menu"
-            className="bg-background fixed inset-0 z-40 overflow-y-auto [-ms-overflow-style:none] [scrollbar-width:none] sm:hidden [&::-webkit-scrollbar]:hidden"
+            className="bg-background fixed inset-0 z-40 [scrollbar-width:none] overflow-y-auto [-ms-overflow-style:none] sm:hidden [&::-webkit-scrollbar]:hidden"
           >
             <div className="flex flex-col gap-12 px-8 pt-26 pb-8">
               <nav aria-label="Main" className="flex flex-col gap-4">
