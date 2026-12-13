@@ -279,7 +279,7 @@ export const EmploymentHistory: Employment[] = [
   {
     title: "iOS Developer",
     company: "Cerulean Labs",
-    duration: "Jun 2021 – Nov 2023",
+    duration: "Jul 2021 – Nov 2023",
     description:
       "As an iOS developer at Cerulean Labs, I worked on all areas of the iPad Codesign app including the UI, rendering, core application logic, application architecture, data serialisation, and more. I developed many of the app’s core features including its 3D editing tools, 2D vector editing tools, the 2D vector rendering engine, and more.",
     projects: [
