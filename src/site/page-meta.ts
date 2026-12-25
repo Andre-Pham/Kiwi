@@ -1,5 +1,6 @@
 import type { MetaDescriptor } from "react-router"
-import { origin } from "./origin"
+
+const origin = "https://www.andrepham.com"
 
 interface PageMetaParams {
   path: string

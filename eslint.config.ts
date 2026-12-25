@@ -12,7 +12,6 @@ export default tseslint.config(
   // Ignore build output, generated code, and dependencies
   {
     ignores: [
-      "dist",
       "build",
       ".react-router",
       "coverage",
