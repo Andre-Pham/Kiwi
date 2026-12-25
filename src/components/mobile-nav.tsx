@@ -3,7 +3,7 @@ import { useTheme } from "@/hooks"
 import { cn } from "@/lib/utils"
 import { useCallback, useEffect, useId, useRef } from "react"
 import { createPortal } from "react-dom"
-import { NavLink, useLocation } from "react-router-dom"
+import { NavLink, useLocation } from "react-router"
 import { Button } from "./ui/button"
 
 export function MobileNav({

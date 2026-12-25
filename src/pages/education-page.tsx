@@ -2,12 +2,9 @@ import { DownloadButton } from "@/components/download-button"
 import { font } from "@/components/ui/font"
 import { Link } from "@/components/ui/link"
 import { Separator } from "@/components/ui/separator"
-import { useDocumentTitle } from "@/hooks"
 import { cn } from "@/lib/utils"
 
 export function EducationPage() {
-  useDocumentTitle("Education – Andre Pham")
-
   return (
     <div>
       <div className="mt-12">

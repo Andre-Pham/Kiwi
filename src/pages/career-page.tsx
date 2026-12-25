@@ -10,21 +10,18 @@ import { Badge, BadgeGroup } from "@/components/ui/badge"
 import { font } from "@/components/ui/font"
 import { Link } from "@/components/ui/link"
 import { Separator } from "@/components/ui/separator"
-import { EmploymentHistory } from "@/content/career/employment-history"
-import { useDocumentTitle } from "@/hooks"
+import { employmentHistory } from "@/content/career/employment-history"
 import { cn } from "@/lib/utils"
 import { TextAlignStart } from "lucide-react"
 
 export function CareerPage() {
-  useDocumentTitle("Career – Andre Pham")
-
   return (
     <div className="w-full max-w-2xl">
       <div className="mt-12">
         <h1 className={cn(font.display, "text-center")}>Career</h1>
       </div>
 
-      {EmploymentHistory.map((employment, index) => (
+      {employmentHistory.map((employment, index) => (
         <div
           key={employment.company + employment.duration}
           className={cn("w-full max-w-2xl", index === 0 ? "mt-16" : "mt-6")}

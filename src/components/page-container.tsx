@@ -3,16 +3,10 @@ import { font } from "@/components/ui/font"
 import { Separator } from "@/components/ui/separator"
 import { useTheme } from "@/hooks"
 import { cn } from "@/lib/utils"
+import { navItems } from "@/site/nav-items"
 import { Moon, SunMedium } from "lucide-react"
 import { useState } from "react"
-import { Link, NavLink, Outlet, useLocation } from "react-router-dom"
-
-const NAV_ITEMS = [
-  { href: "/showcase", label: "Showcase" },
-  { href: "/career", label: "Career" },
-  { href: "/socials", label: "Socials" },
-  { href: "/education", label: "Education" },
-]
+import { Link, NavLink, Outlet, useLocation } from "react-router"
 
 export function PageContainer() {
   const { toggleTheme } = useTheme()
@@ -42,7 +36,7 @@ export function PageContainer() {
           <div className="hidden items-center gap-6 sm:flex">
             <nav aria-label="Main">
               <ul className="flex items-center gap-6">
-                {NAV_ITEMS.map((item) => (
+                {navItems.map((item) => (
                   <li key={item.href}>
                     <NavLink
                       to={item.href}
@@ -69,7 +63,7 @@ export function PageContainer() {
           </div>
 
           <MobileNav
-            items={NAV_ITEMS}
+            items={navItems}
             open={menuOpen}
             onOpenChange={setMenuOpen}
             className="sm:hidden"

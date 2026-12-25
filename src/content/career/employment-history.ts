@@ -1,6 +1,6 @@
 import type { Employment } from "./employment"
 
-export const EmploymentHistory: Employment[] = [
+export const employmentHistory: Employment[] = [
   {
     title: "Senior Fullstack Developer",
     company: "Contour",

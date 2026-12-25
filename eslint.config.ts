@@ -11,7 +11,14 @@ import tseslint from "typescript-eslint"
 export default tseslint.config(
   // Ignore build output, generated code, and dependencies
   {
-    ignores: ["dist", "build", "coverage", "node_modules", "**/*.d.ts"],
+    ignores: [
+      "dist",
+      "build",
+      ".react-router",
+      "coverage",
+      "node_modules",
+      "**/*.d.ts",
+    ],
   },
 
   // ESLint core recommended rules
@@ -171,6 +178,15 @@ export default tseslint.config(
     plugins: { import: importPlugin },
     rules: {
       "import/no-anonymous-default-export": "off",
+      "import/no-default-export": "off",
+    },
+  },
+
+  // Allow default exports for React Router route modules
+  {
+    files: ["src/root.tsx", "src/routes.ts", "src/routes/**/*.tsx"],
+    plugins: { import: importPlugin },
+    rules: {
       "import/no-default-export": "off",
     },
   },
