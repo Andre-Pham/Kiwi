@@ -1,11 +1,8 @@
 import { font } from "@/components/ui/font"
 import { Link } from "@/components/ui/link"
-import { useDocumentTitle } from "@/hooks"
 import { cn } from "@/lib/utils"
 
 export function SocialsPage() {
-  useDocumentTitle("Socials – Andre Pham")
-
   return (
     <div>
       <div className="mt-12">

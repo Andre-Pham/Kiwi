@@ -1,21 +1,14 @@
 import { Button } from "@/components/ui/button"
 import { font } from "@/components/ui/font"
 import { Separator } from "@/components/ui/separator"
-import { useDocumentTitle, useTheme } from "@/hooks"
+import { useTheme } from "@/hooks"
 import { cn } from "@/lib/utils"
+import { navItems } from "@/site/nav-items"
 import { Moon, Sun } from "lucide-react"
-import { Link } from "react-router-dom"
-
-const NAV_ITEMS = [
-  { href: "/showcase", label: "Showcase" },
-  { href: "/career", label: "Career" },
-  { href: "/socials", label: "Socials" },
-  { href: "/education", label: "Education" },
-]
+import { Link } from "react-router"
 
 export function HomePage() {
   const { toggleTheme } = useTheme()
-  useDocumentTitle("Andre Pham")
 
   return (
     <main className="bg-background">
@@ -56,7 +49,7 @@ export function HomePage() {
 
           <nav aria-label="Main" className="mt-8">
             <ul className="flex flex-wrap items-center gap-3 md:gap-4">
-              {NAV_ITEMS.map((item) => (
+              {navItems.map((item) => (
                 <li key={item.href}>
                   <Button
                     className="font-gitlab-mono font-semibold"

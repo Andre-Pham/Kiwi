@@ -2,12 +2,9 @@ import { ShowcaseImage } from "@/components/showcase-image"
 import { font } from "@/components/ui/font"
 import { Link } from "@/components/ui/link"
 import { Separator } from "@/components/ui/separator"
-import { useDocumentTitle } from "@/hooks"
 import { cn } from "@/lib/utils"
 
 export function ShowcasePage() {
-  useDocumentTitle("Showcase – Andre Pham")
-
   return (
     <div className="w-full max-w-2xl">
       <div className="mt-12">

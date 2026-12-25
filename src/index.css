@@ -8,55 +8,47 @@
   src: url("/fonts/cal-sans-text-variable.woff2") format("woff2");
   font-weight: 300 700;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 
 @font-face {
   font-family: "Plus Jakarta Sans";
-  src: url("/fonts/plus-jakarta-sans-variable.ttf") format("truetype");
+  src: url("/fonts/plus-jakarta-sans-variable.woff2") format("woff2");
   font-weight: 200 800;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 
 @font-face {
   font-family: "Plus Jakarta Sans";
-  src: url("/fonts/plus-jakarta-sans-italic-variable.ttf") format("truetype");
+  src: url("/fonts/plus-jakarta-sans-italic-variable.woff2") format("woff2");
   font-weight: 200 800;
   font-style: italic;
-  font-display: swap;
+  font-display: block;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("/fonts/inter-variable.ttf") format("truetype");
+  src: url("/fonts/inter-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("/fonts/inter-Italic-variable.ttf") format("truetype");
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
+  font-display: block;
 }
 
 @font-face {
   font-family: "GitLab Mono";
-  src: url("/fonts/gitlab-mono.ttf") format("truetype");
+  src: url("/fonts/gitlab-mono.woff2") format("woff2");
   font-weight: 100 800;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 
 @font-face {
   font-family: "Eina 01";
-  src: url("/fonts/eina-01-bold.ttf") format("truetype");
+  src: url("/fonts/eina-01-bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 
 @theme inline {
