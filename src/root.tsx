@@ -13,7 +13,7 @@ import {
 } from "react-router"
 // JS scripts
 import applyThemeScript from "./site/apply-theme.js?raw"
-import stripHtmlScript from "./urls/strip-html.js?raw"
+import stripHtmlScript from "./site/strip-html.js?raw"
 // CSS
 import "./index.css"
 
