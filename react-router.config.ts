@@ -1,5 +1,5 @@
 import type { Config } from "@react-router/dev/config"
-import { copyFile, readdir, rename, rmdir } from "node:fs/promises"
+import { readdir, rename, rmdir } from "node:fs/promises"
 import path from "node:path"
 
 export default {
@@ -26,7 +26,7 @@ export default {
         await rmdir(directory)
       }
     }
-    await copyFile(
+    await rename(
       path.join(clientDirectory, "__spa-fallback.html"),
       path.join(clientDirectory, "404.html"),
     )
