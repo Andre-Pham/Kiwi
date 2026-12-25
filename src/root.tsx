@@ -11,8 +11,11 @@ import {
   type LinkDescriptor,
   type MetaDescriptor,
 } from "react-router"
+// JS scripts
+import applyThemeScript from "./site/apply-theme.js?raw"
+import stripHtmlScript from "./urls/strip-html.js?raw"
+// CSS
 import "./index.css"
-import headScript from "./site/head-script.js?raw"
 
 export function meta(): MetaDescriptor[] {
   return [{ title: pages.home.title }]
@@ -52,7 +55,8 @@ export function Layout({ children }: { children: ReactNode }) {
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <Meta />
         <Links />
-        <script dangerouslySetInnerHTML={{ __html: headScript }} />
+        <script dangerouslySetInnerHTML={{ __html: stripHtmlScript }} />
+        <script dangerouslySetInnerHTML={{ __html: applyThemeScript }} />
       </head>
       <body>
         {children}
