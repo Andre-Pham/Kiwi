@@ -11,11 +11,9 @@ import {
   type LinkDescriptor,
   type MetaDescriptor,
 } from "react-router"
-// JS scripts
+import "./index.css"
 import applyThemeScript from "./site/apply-theme.js?raw"
 import stripHtmlScript from "./site/strip-html.js?raw"
-// CSS
-import "./index.css"
 
 export function meta(): MetaDescriptor[] {
   return [{ title: pages.home.title }]
