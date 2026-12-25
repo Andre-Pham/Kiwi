@@ -83,6 +83,7 @@ export default tseslint.config(
         },
       ],
       "func-style": ["error", "declaration"],
+      "object-shorthand": ["error", "properties"],
     },
   },
 
