@@ -16,7 +16,10 @@ import applyThemeScript from "./site/apply-theme.js?raw"
 import stripHtmlScript from "./site/strip-html.js?raw"
 
 export function meta(): MetaDescriptor[] {
-  return [{ title: pages.home.title }]
+  return [
+    { title: pages.home.title },
+    { name: "description", content: pages.home.description },
+  ]
 }
 
 export function links(): LinkDescriptor[] {
