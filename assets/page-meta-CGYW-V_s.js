@@ -1,0 +1,1 @@
+const p="https://www.andrepham.com";function c(o){const{path:r,title:t,description:e}=o,n=p+r;return[{title:t},{name:"description",content:e},{tagName:"link",rel:"canonical",href:n},{property:"og:type",content:"website"},{property:"og:title",content:t},{property:"og:description",content:e},{property:"og:url",content:n}]}export{c as p};
